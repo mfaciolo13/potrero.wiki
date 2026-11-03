@@ -6,6 +6,8 @@
 
 En esta planning se cargó el backlog pensando en tres sprints, con el foco puesto en el Sprint 1.
 
+Se parte de los acuerdos de la [retro del Sprint 0](Retro-Sprint-0), entre ellos la guía de estilo del frontend.
+
 ## Capacidad
 
 | Persona | Capacidad | Rol en el sprint |

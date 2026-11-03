@@ -6,7 +6,7 @@ Plataforma web y mobile (React Native con Expo) para organizar torneos de fútbo
 
 | Sprint | Fechas | Documentos |
 |---|---|---|
-| 0 | 30/10 al 02/11 | [Planning](Planning-Sprint-0) |
+| 0 | 30/10 al 02/11 | [Planning](Planning-Sprint-0), [Retro](Retro-Sprint-0) |
 | 1 | 03/11 al 16/11 | [Planning](Planning-Sprint-1) |
 | 2 | 17/11 al 30/11 | pendiente |
 | 3 | 01/12 al 14/12 | pendiente |

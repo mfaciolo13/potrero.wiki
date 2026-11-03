@@ -6,4 +6,5 @@
 **Sprints**
 
 - [Planning Sprint 0](Planning-Sprint-0)
+- [Retro Sprint 0](Retro-Sprint-0)
 - [Planning Sprint 1](Planning-Sprint-1)
